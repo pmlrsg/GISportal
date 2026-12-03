@@ -723,7 +723,7 @@ settings.load_data_values = function(req, res) {
                            }
                         });
                   } else if (content_type == "text/plain" || content_type == "text/html") {
-                     response_text = name + ":<br/>" + body.replace(/(?:\r\n|\r|\n)/g, '<br />');
+                     response_text = "An error occured loading data values. Please contact the site owner at rsgadmin@pml.ac.uk";
                   }
                   res.send(response_text);
                }
