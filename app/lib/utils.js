@@ -126,7 +126,7 @@ utils.handleError = function(err, res) {
    try {
       res.status(err.status || 500);
       res.send({
-         message: err.message
+         message: "An error has occured. Please contact rsgadmin@pml.ac.uk to report your problem"
       });
       log.error(err);
    } catch (e) {}
